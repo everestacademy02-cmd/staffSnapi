@@ -1,0 +1,9 @@
+{
+  "name": "Everest Academy Attendance",
+  "description": "Universal cloud-based staff attendance system with biometric verification and admin control.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone",
+    "geolocation"
+  ]
+}
